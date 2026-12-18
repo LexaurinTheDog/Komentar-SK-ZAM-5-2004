@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 5/2004 Z. z., o službách zamestnanosti
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Úvod, metóda, základné údaje
 - [01-chapter.md](01-chapter.md) — Základné ustanovenia, Sprostredkovanie zamestnania, Poradenské služby, I. (§ 1 – § 20b)
 - [02-chapter.md](02-chapter.md) — Zamestnávanie štátnych príslušníkov tretej krajiny (§ 21 – § 23)
