@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 5/2004 Z. z., o službách zamestnanosti
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 Odborný komentár k slovenskému Zákonu o službách zamestnanosti — základnému predpisu upravujúcemu štátnu politiku zamestnanosti a služby zamestnanosti poskytované Ústredím práce, sociálnych vecí a rodiny a úradmi práce, sociálnych vecí a rodiny: sprostredkovanie zamestnania, poradenské služby, vzdelávanie a prípravu pre trh práce, evidenciu uchádzačov o zamestnanie a záujemcov o zamestnanie, aktívne opatrenia na trhu práce (príspevky na podporu zamestnávania), zamestnávanie občanov so zdravotným postihnutím, ako aj zamestnávanie štátnych príslušníkov tretích krajín. Zákon nadobudol účinnosť 1. februára 2004. Komentár sa venuje jeho hlavnému, samostatnému predmetu úpravy (Čl. I, § 1 – § 73) — **148 paragrafových jednotiek**; novelizačné články Čl. II a nasl., ktorými sa menia a dopĺňajú iné zákony, nie sú predmetom tohto komentára.
 
 Konsolidované znenie k **1. 8. 2026**, zdroj [slov-lex.sk](https://www.slov-lex.sk/static/SK/ZZ/2004/5/20260801.html).
@@ -10,7 +12,7 @@ Viz [INDEX.md](INDEX.md) — kompletný prehľad kapitol podľa systematiky zák
 
 ## Metóda
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo štátneho portálu Slov-Lex), bez využitia živej právnej databázy. **Judikatúra nie je súčasťou tejto verzie** — bude doplnená v samostatnej neskoršej fáze, rovnako ako u sesterských komentárov tohto autora.
+Komentár vznikol **výhradne z miestne dostupných materiálov** (konsolidované znenie zo štátneho portálu Slov-Lex), bez využitia živej právnej databázy.
 
 ## Licencia
 
